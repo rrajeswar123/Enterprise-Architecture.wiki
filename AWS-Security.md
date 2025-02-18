@@ -16,3 +16,4 @@ Automation and DevOps: Apply checklists and convert to IaC for automation and CI
 •	Performance Monitoring: Apply the performance best practices tips for each service to improve your current performance and monitoring setup. Include findings on metrics and alert
 
 Incident Management: Include a checklist for incident management practices to evaluate your incident response processes. Document response times and incident handling procedures, and recommend enhancements for quicker s configurations, and recommend improvements based on the checklist.
+
