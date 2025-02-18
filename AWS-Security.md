@@ -1,6 +1,6 @@
-# Welcome to the Enterprise-Architecture wiki!##
+# Saayam for All Security Requirements ##
 
-## AWS Security Review - Authentication and Authorisation
+## AWS Security Review 
 * Authentication
 * Authorization
 * Roles 
