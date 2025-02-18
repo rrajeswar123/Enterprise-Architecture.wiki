@@ -7,4 +7,5 @@
 ## Consequences
 - Detail the trade-offs and potential impacts.
 ## Status
+ - Whether the decision is proposed, accepted, or deprecated.
 ***
